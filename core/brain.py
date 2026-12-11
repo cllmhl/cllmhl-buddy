@@ -326,7 +326,7 @@ class BuddyBrain:
                 )
                 
                 # Controllo aggiuntivo per l'illuminazione
-                if global_state.luminance is None or global_state.luminance < 150:
+                if global_state.luminance is None or global_state.luminance < 200:  # Soglia di luminosità bassa
                     logger.info("💡 Bassa luminosità rilevata all'ingresso, accendo le luci")
                     output_events.append(
                         create_output_event(
